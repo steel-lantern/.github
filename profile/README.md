@@ -1,8 +1,8 @@
 # Steel Lantern
 
-Independent B2B verification, compliance, and public-record software — built and operated in North Carolina.
+We build tools for people who need to check a public record, track a change, or pick up work without starting over.
 
-Every platform works directly from primary public records or seals verifiable cryptographic receipts. Published prices, live self-serve testing, zero black-box scores, zero sales calls.
+**[Living Stack Free 1.0.1](https://livingstack.steellantern.com/free)** remembers your newest 300 notes in Claude Code or Codex. [Complete Local 1.0.0](https://livingstack.steellantern.com/team) shares your full history across both agents and includes 23 tools for $19 once.
 
 ## Platforms
 
@@ -12,11 +12,10 @@ Every platform works directly from primary public records or seals verifiable cr
 | **TownDesk** | Municipal council minutes with speaker attribution, timestamps & FOIA desk | [towndeskhq.com](https://towndeskhq.com) |
 | **ClearRoster** | Zero-PHI healthcare OIG, SAM.gov, OFAC & state Medicaid exclusion checks | [clearroster.steellantern.com](https://clearroster.steellantern.com) |
 | **FluxProof** | Cryptographic web evidence, DigiCert RFC 3161 timestamps & Verifiable Agent Fetch | [fluxproof.steellantern.com](https://fluxproof.steellantern.com) |
-| **CivicDataForge** | Official government data & 120-market STR permit audit gateway (AWS, Apify, MCP) | [civicdataforge.steellantern.com](https://civicdataforge.steellantern.com) |
-| **Living Stack** | Shared local project memory for Claude Code & Codex with signed exports | [livingstack.steellantern.com](https://livingstack.steellantern.com) |
+| **CivicDataForge** | Official government data & short-term rental permit checks with links to the source | [civicdataforge.steellantern.com](https://civicdataforge.steellantern.com) |
+| **Living Stack** | Local project memory · Free and Complete Local | [livingstack.steellantern.com](https://livingstack.steellantern.com) |
 
 ## Verification & Contact
 
 - **Portfolio & Status:** [steellantern.com](https://steellantern.com)
-- **Cryptographic Trust Registry:** [steellantern.com/verify](https://steellantern.com/verify) · [`/.well-known/keys.json`](https://steellantern.com/.well-known/keys.json)
 - **Direct Engineering Support:** [bryan@steellantern.com](mailto:bryan@steellantern.com) (replies within one business day)
